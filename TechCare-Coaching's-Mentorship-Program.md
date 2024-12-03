@@ -2,7 +2,7 @@ Welcome to the techcare_onboarding wiki!
 
 Visit TechCare Coaching website for our complete list of services: https://techcarecoaching.com/
 
-## Goals and Benefits of TechCare Coaching's Mentorship Program
+## Goals and Benefits
 For mentees:
 
 - Gain the opportunity to work on complex software projects.
