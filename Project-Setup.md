@@ -16,3 +16,44 @@ Common tools to start a repo:
 - language specific environment management: For Python, use venv to create a repo's Python environment and define Python dependencies in requirements.txt. Avoid running `pip install <library>` directly on your system.
 - .gitignore: Use sites such as https://www.toptal.com/developers/gitignore to generate `.gitignore` file to avoid accidentally committing system files or sensitive files to Github.
 - Github Actions: running workflows upon push, suitable for running tests, building and publishing Docker containers, deploying applications.
+
+## Tools
+
+### Postman for testing API endpoints
+https://www.postman.com/downloads/
+
+After starting Postman app, click on `Or continue with the lightweight API client.` to skip creating a new account.
+
+Now you can run a webapp locally, and start sending API requests to `localhost:<port>/api/some/endpoint` via Postman.
+
+Getting started in Postman: https://learning.postman.com/docs/getting-started/overview/
+
+### DBeaver for Database operations
+Go to https://dbeaver.io/download/ and choose a DBeaver Community binary.
+
+Upon running DBeaver the first time, it offers a sample SQLite database for exploration. From here, you can browse tables, see their columns, and explore indexes...
+
+You can also explore your own SQLite file usually created as part of our webdev projects.
+
+1. Locate the generated database file, e.g. at `flask-tutorial/tutorial/instance/flaskr.sqlite`
+2. From DBeaver's Database Navigator tab on the left, right click > Create > Connection. Select SQLite, and click Open to browse to the `flaskr.sqlite`
+3. Hit Finish, the `flaskr.sqlite` should be visible for exploration
+
+You can play with the following operations
+- run a SELECT query
+- insert a Post
+- update a Post
+- Create a ERD (Entity Relation Diagrams) to create graphic presentations of database entities and the relations between them (right click on Diagrams at the bottom left, choose Create New ER Diagram, and select Post and User tables)
+
+
+Examples
+
+```
+INSERT INTO user (username, password ) VALUES('guest', 'guest')
+
+INSERT INTO post (author_id, title, body) VALUES (1, 'First post', 'This is some text')
+
+```
+
+### Docker Desktop for running Docker and Kubernetes
+https://docs.docker.com/desktop/setup/install/mac-install/
