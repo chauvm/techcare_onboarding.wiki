@@ -16,6 +16,7 @@ Common tools to start a repo:
 - language specific environment management: For Python, use venv to create a repo's Python environment and define Python dependencies in requirements.txt. Avoid running `pip install <library>` directly on your system.
 - .gitignore: Use sites such as https://www.toptal.com/developers/gitignore to generate `.gitignore` file to avoid accidentally committing system files or sensitive files to Github.
 - Github Actions: running workflows upon push, suitable for running tests, building and publishing Docker containers, deploying applications.
+- Database schema diagrams: Use https://dbdiagram.io/d to visualize tables and their relationships. Remember to commit the definition to the project repo, e.g. under `docs/db-diagram-poc.txt`. Consult their [docs](https://dbml.dbdiagram.io/docs) for annotations.  
 
 ## Tools
 
