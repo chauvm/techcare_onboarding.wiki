@@ -1,0 +1,1 @@
+- Install NestCLI by running `npm install -g @nestjs/cli` (https://docs.nestjs.com/cli/overview)
