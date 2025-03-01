@@ -1,3 +1,4 @@
+- Task tracking: https://github.com/users/chauvm/projects/4/views/1
 - Mono repo to host most services: https://github.com/chauvm/children_book
   - backend/: Reader backend
   - frontend/: Reader frontend
