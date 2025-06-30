@@ -1,8 +1,5 @@
 - Task tracking: https://github.com/users/chauvm/projects/4/views/1
 - Mono repo to host most services: https://github.com/chauvm/children_book
-  - backend/: Reader backend
-  - frontend/: Reader frontend
-  - voice_service: Voice service in FastAPI
 - Repo to host stories (source of truth): https://github.com/chauvm/children_book_stories
 - MuopDB Python client: https://github.com/chauvm/muopdb_python_client
 - MuopDB server: https://github.com/hicder/muopdb
